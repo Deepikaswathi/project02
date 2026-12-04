@@ -1,0 +1,334 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+/* Main Container */
+
+.container {
+    width: 100%;
+    max-width: 650px;
+}
+
+.todo-box {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+
+    color: #5b4bc4;
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+
+    color: #888;
+
+    margin-bottom: 30px;
+}
+
+/* Input Section */
+
+.input-section {
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.input-section input {
+    flex: 1;
+
+    padding: 15px;
+
+    border: 2px solid #e0e0e0;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.input-section input:focus {
+    border-color: #764ba2;
+}
+
+.input-section button {
+    padding: 15px 22px;
+
+    background: #764ba2;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.input-section button:hover {
+    background: #5b3b8a;
+
+    transform: translateY(-3px);
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #f3f0ff;
+
+    padding: 18px 8px;
+
+    text-align: center;
+
+    border-radius: 12px;
+}
+
+.stat-card h2 {
+    color: #764ba2;
+
+    font-size: 27px;
+}
+
+.stat-card p {
+    color: #777;
+
+    font-size: 13px;
+}
+
+/* Task Heading */
+
+.list-heading {
+    color: #333;
+
+    font-size: 21px;
+
+    margin-bottom: 18px;
+}
+
+/* Task List */
+
+#taskList {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    background: #f8f7fc;
+
+    padding: 15px;
+
+    margin-bottom: 12px;
+
+    border-radius: 12px;
+
+    border-left: 5px solid #764ba2;
+
+    transition: 0.3s;
+}
+
+.task-item:hover {
+    transform: translateX(5px);
+
+    background: #f0ebff;
+}
+
+.task-left {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+.task-left input {
+    width: 18px;
+
+    height: 18px;
+
+    cursor: pointer;
+
+    accent-color: #764ba2;
+}
+
+.task-text {
+    color: #333;
+
+    font-size: 15px;
+
+    overflow-wrap: anywhere;
+}
+
+/* Completed Task */
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+
+    color: #999;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    background: #ffeded;
+
+    color: #e63946;
+
+    border: none;
+
+    padding: 9px 13px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #e63946;
+
+    color: white;
+}
+
+/* Empty Message */
+
+#emptyMessage {
+    text-align: center;
+
+    color: #999;
+
+    padding: 25px 5px;
+}
+
+/* Clear Button */
+
+.clear-btn {
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 20px;
+
+    background: #fff0f0;
+
+    color: #e63946;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.clear-btn:hover {
+    background: #e63946;
+
+    color: white;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+
+    .todo-box {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+
+    .stats {
+        gap: 7px;
+    }
+
+    .stat-card {
+        padding: 14px 5px;
+    }
+
+    .stat-card h2 {
+        font-size: 22px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+}
